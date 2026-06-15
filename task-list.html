@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow - Task List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>TaskFlow</h1>
+      <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="add-task.html">Add Task</a>
+        <a href="task-list.html">Task List</a>
+        <a href="about.html">About</a>
+      </nav>
+    </header>
+
+    <main>
+      <h2>Task List</h2>
+
+      <div class="filter-buttons">
+        <a href="#" class="btn">All</a>
+        <a href="#" class="btn btn-secondary">Pending</a>
+        <a href="#" class="btn btn-success">Completed</a>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Due Date</th>
+            <th>Priority</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Complete DevOps Assignment</td>
+            <td>2026-06-20</td>
+            <td class="priority-high">High</td>
+            <td class="status-pending">Pending</td>
+            <td><a href="task-detail.html" class="btn">View</a></td>
+          </tr>
+          <tr>
+            <td>Setup CI/CD Pipeline</td>
+            <td>2026-06-18</td>
+            <td class="priority-high">High</td>
+            <td class="status-completed">Completed</td>
+            <td><a href="task-detail.html" class="btn">View</a></td>
+          </tr>
+          <tr>
+            <td>Write Team Reflection</td>
+            <td>2026-06-22</td>
+            <td class="priority-medium">Medium</td>
+            <td class="status-pending">Pending</td>
+            <td><a href="task-detail.html" class="btn">View</a></td>
+          </tr>
+          <tr>
+            <td>Capture Screenshots</td>
+            <td>2026-06-23</td>
+            <td class="priority-low">Low</td>
+            <td class="status-pending">Pending</td>
+            <td><a href="task-detail.html" class="btn">View</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </main>
+
+    <footer>
+      <p>TaskFlow &copy; 2026 | DevOps Fundamentals Assignment</p>
+    </footer>
+  </div>
+</body>
+</html>
